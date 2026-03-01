@@ -1,0 +1,8 @@
+Must have features:
+1. Responsive UI
+2. Rating Ranking system
+
+
+Will do later:
+1. Player profile with performance chart
+2. Daily puzzle

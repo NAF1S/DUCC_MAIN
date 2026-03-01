@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhaka University Chess Club</title>
+    <meta name="description" content="Official landing page of Dhaka University Chess Club (DUCC). Join, learn, and compete." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <div class="container nav-wrap">
+            <a href="#top" class="brand" aria-label="Dhaka University Chess Club home">
+                <img src="../media/New%20logo%20DUCC%20without%20bg.png" alt="Dhaka University Chess Club logo" class="brand-logo">
+                <span>Dhaka University Chess Club</span>
+            </a>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#activities">Activities</a>
+                <a href="#rating">Rating</a>
+                <a href="#join">Join</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </nav>
+        </div>
+        <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+            <a href="#about">About</a>
+            <a href="#activities">Activities</a>
+            <a href="#rating">Rating</a>
+            <a href="#join">Join</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Welcome to DUCC</p>
+                    <h1>Dhaka University Chess Club</h1>
+                    <p class="hero-text">
+                        A vibrant community for students who love strategy, competition, and growth.
+                        From beginner training sessions to university-level tournaments, DUCC is where chess minds meet.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#join" class="btn btn-primary">Become a Member</a>
+                        <a href="#activities" class="btn btn-secondary">Explore Activities</a>
+                    </div>
+                </div>
+                <div class="hero-card" aria-label="Club highlights">
+                    <h2>Club Highlights</h2>
+                    <ul>
+                        <li>Weekly practice sessions</li>
+                        <li>Inter-department tournaments</li>
+                        <li>Rating and puzzle workshops</li>
+                        <li>Friendly, inclusive community</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <h2>About DUCC</h2>
+                <p>
+                    Dhaka University Chess Club promotes analytical thinking, sportsmanship, and leadership through chess.
+                    We support players of all levels and organize events that help students sharpen both game skills and confidence.
+                </p>
+            </div>
+        </section>
+
+        <section class="section muted" id="activities">
+            <div class="container">
+                <h2>What We Do</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Training Sessions</h3>
+                        <p>Structured classes for opening principles, middlegame plans, and endgame technique.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Campus Tournaments</h3>
+                        <p>Regular competitions that create opportunities to test skill under real tournament pressure.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Community Events</h3>
+                        <p>Simultaneous exhibitions, puzzle challenges, and social meetups to build team spirit.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="rating">
+            <div class="container">
+                <h2>Rating</h2>
+                <p>Track player ratings from Chess.com and Lichess through the DUCC rating feature.</p>
+                <div class="rating-board">
+                    <p id="ratingStatus" class="rating-status">Click Rating to load all players.</p>
+                    <div class="rating-table-wrap">
+                        <table class="rating-table" aria-label="Player ratings">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Chess.com</th>
+                                    <th>Lichess</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ratingTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="join">
+            <div class="container join-box">
+                <h2>Join the Club</h2>
+                <p>Whether you are a complete beginner or a strong tournament player, DUCC welcomes you.</p>
+                <a href="#contact" class="btn btn-primary">Get Membership Info</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="container footer-grid">
+            <div>
+                <h3>Dhaka University Chess Club</h3>
+                <p>University of Dhaka, Bangladesh</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Email: ducc@example.com</p>
+                <p>Facebook: facebook.com/duchessclub</p>
+            </div>
+        </div>
+        <p class="copyright">© <span id="year"></span> Dhaka University Chess Club. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
